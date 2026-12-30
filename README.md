@@ -1,0 +1,1 @@
+1st project playing with Strata / Qwen3.8-Flash-Next running locally.  My son and I love playing Split Fiction but he has trouble understanding the whole story as his knowledge of English is still quite limited.  I wanted to try if it was possible to extract the subtitle data, translate it and replace it in the original game files.
