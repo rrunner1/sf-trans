@@ -1,0 +1,150 @@
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_6	CC: (dreunende metaalklappen)
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_2	CC: (harde doeklap)
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_5	CC: (machine gonst)
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_13	CC: - [Bewaker 1] Hé!\n- [Bewaker 2] Rader!\nNO_CC: - Hé!\n- Rader!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_14	CC: - [Bewaker 1] Laat ons binnen!\n- [Bewaker 2] Doe open!\nNO_CC: - Laat ons binnen!\n- Doe open!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_15	CC: - [Bewaker 1] Doe de deur open, Rader!\nNO_CC: - Doe de deur open, Rader!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_4	CC: - [Mio] Ja man!\n- [Zoe] Gelukt!\nNO_CC: - Ja man!\n- Gelukt!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_8	CC: - [Rader] Nee, nee, nee!\nNO_CC: - Nee, nee, nee!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_12	CC: - [Rader] Nee.\nNO_CC: - Nee.
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_25	CC: Hier ben ik... een... God! (schreeuwt)\nNO_CC: Hier ben ik... een... God!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_17	Alleen over mijn lijk!
+SEQ_RealWorld_HearthHub_StoryMachine_Meltdown_Line_24	hier ben ik degene die de regels bepaalt.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_15	- En kopen we tijd om de Machine te herstellen.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_24	- Gaan wij naar het onderbewuste?
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_17	- Maar meneer, we weten niet\nof hun brein dat aankan.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_27	- Kom op, we gaan!
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_23	- Veel succes met die glitch\nin het doolhof van je onderbewuste.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_7	- Ik verlies deze strijd niet.\nEr moet iets zijn dat we kunnen doen.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_18	- Het kan me niets schelen! Maak het klaar!
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_11	- Als we—\nAls we de machine op vol vermogen zetten,
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_14	- Misschien niet,\nmaar het leidt ze wel af.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_9	- Nee. Nee, dat is te riskant.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_19	- Meteen, meneer.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_10	- Spreek luid en duidelijk!
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_13	- Dat is te gevaarlijk.\nWe kunnen hun veiligheid niet garanderen.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_6	- De machine overleeft nog een klap niet.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_5	- Ze hebben nog een glitch gevonden, meneer.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_2	- Whoa. Oké,\nwe breken verdomd snel uit.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_20	CC:
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_28	CC: (Mio en Zoe schreeuwen)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_26	CC: (Mio en Zoe slaken een kreet)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_8	CC: (ademt uit)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_21	CC: (machine gonst)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_1	CC: (portaal pulseert)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_25	CC: (portaal krast)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_22	CC: (regelmatige pulsen en gonsgeluiden)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_4	CC: (spanningsmuziek)
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_3	CC: - Hopelijk. (ademt uit)\nNO_CC: - Hopelijk.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_16	Ja... ja, zo is het. Maak het klaar.
+SEQ_RealWorld_HearthHub_StoryMachine_Reboot_Line_12	we zouden ze misschien\nkunnen sturen in hun onderbewuste, meneer.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_6	- Straks zijn ze hersendood!
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_19	- Bel voor mij de National Guard maar.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_11	- Maak dat je wegkomt! Allebei!\n- Maar meneer...
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_22	- Als ze doorbranden,
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_14	- Start volledige afsluiting bij alle posten.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_3	- Het werkt. Het herstelprotocol is actief.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_5	- Houd je focus\nop het herstellen van de machine.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_4	- Meneer, hun waarden dalen, snel zelfs.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_7	- Het enige dat telt\nis mijn machine beschermen.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_9	- Dan doe je dat maar alleen, meneer.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_2	CC:
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_1	CC: (bubbels pulseren)\n(machine gonst)
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_21	CC: (ademt diep uit)
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_13	CC: - [Assistent] (fluistert) Ga gewoon.\nNO_CC: - Ga gewoon.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_18	CC: - [Bestuurslid 1] De politie is gebeld.\nNO_CC: - De politie is gebeld.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_16	CC: - [Bestuurslid 2] Wat\nben je in hemelsnaam aan het doen?\nNO_CC: - Wat ben je in hemelsnaam aan het doen?
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_20	CC: - [Bestuurslid 3] Rader?!\nNO_CC: - Rader?!
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_17	CC: - [Bestuurslid 3] Je moet dit stoppen.\nNO_CC: - Je moet dit stoppen
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_12	CC: - [Rader] Maak dat je wegkomt! Ontslagen! Ga!\nNO_CC: - Maak dat je wegkomt! Ontslagen! Ga!
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_10	Daar wil ik geen deel meer van uitmaken.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_15	Niemand naar binnen, niemand naar buiten.
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_8	Begrepen?
+SEQ_RealWorld_HearthHub_StoryMachine_Sacrifice_Line_23	branden ze door.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_16	- Absoluut!
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_15	- Hé, maak dat we hier wegkomen.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_9	- Mijn Machine.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_13	- Oh, stil nou.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_6	- Ja.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_14	- Ja. Bewaar het voor de biografie.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_5	- Oké?
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_2	CC: (Mio en Zoe grunten)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_3	CC: (Mio en Zoe hijgen)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_7	CC: (Rader kreunt)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_17	CC: (Rader hijgt en kreunt)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_11	CC: (Rader hijgt)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_8	CC: (Rader hijgt)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_1	CC: (dramatische scifi-muziek)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_4	CC: (opgeluchte zuchten)
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_10	CC: [Rader] Mijn levenswerk.\nNO_CC: Mijn levenswerk.
+SEQ_RealWorld_HearthHub_StoryMachine_Victory_Line_12	Je hebt alles verpest.
+SEQ_Sanctuary_Below_HydraBoss_SkydiveIntro_Start_Line_1	CC: (griezelige muziek)
+SEQ_Sanctuary_Below_HydraBoss_SkydiveIntro_Start_Line_3	CC: (hydra skreeuwt)
+SEQ_Sanctuary_Below_HydraBoss_SkydiveIntro_Start_Line_2	CC: (doffe slagen)\n(gespetter van water)
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_7	- Zoe!
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_3	- Zoe, pas op!
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_6	CC: (Zoe kreunt en hijgt)
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_5	CC: (grunts en doffe slagen)
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_1	CC: (hart klopt)
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_4	CC: (hartslagen)\n(gierend geruis)
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_2	CC: (hoge mysterieuze toon)
+SEQ_Sanctuary_Boss_Arena_DarkMaterial_Line_8	CC: (slaan van vleugels)\n(vogels skreeuwen)
+SEQ_Sanctuary_Boss_Arena_FallFromCompanions_Line_1	CC: (gebrul)
+SEQ_Sanctuary_Boss_Arena_FallFromCompanions_Line_2	CC: (gebrul)
+SEQ_Sanctuary_Boss_Arena_FallFromCompanions_Line_4	CC: (geschreeuw)
+SEQ_Sanctuary_Boss_Arena_FallFromCompanions_Line_3	CC: - (geschreeuw) Nee, nee, nee!\nNO_CC: - Nee, nee, nee!
+SEQ_Sanctuary_Boss_Arena_Rescue_Line_1	CC: (Zoe hijgt)
+SEQ_Sanctuary_Boss_Arena_Rescue_Line_3	CC: - [Mio] Kom, we moeten weg!\nNO_CC: - Kom, we moeten weg!
+SEQ_Sanctuary_Boss_Arena_Rescue_Line_2	CC: - [Mio] Oké?\n- [Zoe] Ja...\nNO_CC: - Oké?\n- Ja...
+SEQ_Sanctuary_Boss_Hydra_Attack_Line_3	- Opstaan, Zoe. Kom op.
+SEQ_Sanctuary_Boss_Hydra_Attack_Line_1	CC: (doffe slagen en grunts van Zoe en Mio)
+SEQ_Sanctuary_Boss_Hydra_Attack_Line_2	CC: - Het medaillon! (hijgt) Ik ben het medaillon kwijt!\nNO_CC: - Het medaillon! Ik ben het medaillon kwijt!
+SEQ_Sanctuary_Boss_Hydra_Inside_Line_2	- Kijk, Zoe! Jij de helft. Die moet dichtbij zijn.
+SEQ_Sanctuary_Boss_Hydra_Inside_Line_1	CC: (Mio en Zoe grunten en hijgen)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_14	- Maar het was een ongeluk, Zoe.
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_20	- Ella!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_17	- Ella?
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_7	- Ik kon me niet vasthouden...
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_2	- Het begon te spoken na de dood van Ella,
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_36	- De mijne ook!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_15	- Nee! Ella stierf door mij!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_35	- Er is iets met mijn medaillon!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_6	- Wat bedoel je?
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_34	- Ja!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_33	- Zoe! Oké?
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_4	Alles door mij.
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_32	CC: (Hydra gromt)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_29	CC: (Mio grunt)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_10	CC: (Zoe schreeuwt het van de pijn)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_28	CC: (Zoe snikt)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_25	CC: (Zoe spant en schreeuwt)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_16	CC: (kindergeschreeuw in de verte)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_31	CC: (grunts en hijgen)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_30	CC: (brullend en bruisend water)
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_22	CC: - [Ella] Laat niet los!\nNO_CC: - Laat niet los!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_18	CC: - [Ella] Zoe!\nNO_CC: - Zoe!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_24	CC: - [Ella] Zoe!\nNO_CC: - Zoe!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_26	CC: - [Ella] Zoe!!\nNO_CC: - Zoe!!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_1	CC: - [Mio] Is dit jouw thuis?\nNO_CC: - Is dit jouw thuis?
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_37	CC: - [Mio] Laten we samenkomen!\nNO_CC: - Laten we samenkomen!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_23	CC: - [Zoe] Houd vol!\nNO_CC: - Houd vol!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_27	CC: - [Zoe] Nee! Nee! Nee!! (huilt)\nNO_CC: - Nee! Nee! Nee!!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_5	CC: Omdat ik me niet kon vasthouden. (zucht)\nNO_CC: Omdat ik me niet kon vasthouden.
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_21	CC: Ella! (huilt)\nNO_CC: Ella!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_13	CC: Ik kon me niet vasthouden! (snikt)\nNO_CC: Ik kon me niet vasthouden!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_11	CC: De natte stenen... (snikt)\nNO_CC: De natte stenen
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_19	Help!
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_12	Ze gleed uit en ik...
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_8	We mochten niet naar de rivier...
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_9	maar ik heb haar overgehaald...
+SEQ_Sanctuary_Boss_Hydra_Reveal_Line_3	dus lieten we het verkrotten.
+SEQ_Sanctuary_Centepede_Door_Wade_Line_2	- Wat, verdomme?
+SEQ_Sanctuary_Centepede_Door_Wade_Line_3	CC: (wezens krijsen)
+SEQ_Sanctuary_Centepede_Door_Wade_Line_1	CC: (dreunen van de deur)
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_18	- ...één vonk schijnt als de zon.
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_4	- ...en sommige wegen zijn er om te lopen
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_12	- ...maar uiteindelijk was het altijd aan jou.
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_9	- ...wat je jezelf niet kunt geven.
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_17	- Onthoud altijd: in volledige duisternis...
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_21	- Had ik het maar geweten...
+SEQ_Sanctuary_Centipede_Parents_Farewell_Line_14	- Alleen iemand die je vanaf het begin liefhad...

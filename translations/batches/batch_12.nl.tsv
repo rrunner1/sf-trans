@@ -1,0 +1,150 @@
+SEQ_Summit_StormSiegeFinale_Chase_Temple_Line_3	CC: - [Zoe] Alles goed?\nNO_CC: - Alles goed?
+SEQ_Summit_StormSiegeFinale_LastSlide_Collapse_Line_1	CC: (Megalith brult)
+SEQ_Summit_StormSiegeFinale_LastSlide_Collapse_Line_4	CC: (Megalith brult)\n- [Zoe] We komen eraan!\nNO_CC: - We komen eraan!
+SEQ_Summit_StormSiegeFinale_LastSlide_Collapse_Line_3	CC: (Mio en Zoe hijgen)
+SEQ_Summit_StormSiegeFinale_LastSlide_Collapse_Line_5	CC: (Mio en Zoe schreeuwen)
+SEQ_Summit_StormSiegeFinale_LastSlide_Collapse_Line_2	CC: (Mio en Zoe roepen)
+SEQ_Summit_StormSiegeFinale_Part2_Transition_Line_4	CC: (Megalith gebrul)
+SEQ_Summit_StormSiegeFinale_Part2_Transition_Line_1	CC: (Mio en Zoe hijgen)
+SEQ_Summit_StormSiegeFinale_Part2_Transition_Line_3	CC: (Zoe kreunt en schreeuwt)
+SEQ_Summit_StormSiegeFinale_Part2_Transition_Line_2	CC: - [Zoe] Houdvast!\nNO_CC: - Houdvast!
+SEQ_Summit_StormSiegeFinale_Part2_WeakpointBackSmash_Line_1	CC: (gebrul)
+SEQ_Summit_StormSiegeFinale_Part2_WeakpointBackSmash_Line_2	CC: (harde klappen)\n(rotsen brokkelen af)
+SEQ_Summit_StormSiegeFinale_Part3_TransitionStart_Line_1	CC: (Megalith gebrul)
+SEQ_Summit_StormSiegeFinale_Part4_FirstHeadReaction_Line_1	CC: (Megalith gebrul)
+SEQ_Summit_StormSiegeFinale_Part4_SecondHeadReaction_Line_1	CC: (Megalith gebrul)
+SEQ_Summit_StormSiegeFinale_ToHead_FromClouds_Line_2	CC: (Mio en Zoe kreunen en hijgen)
+SEQ_Summit_StormSiegeFinale_ToHead_FromClouds_Line_1	CC: (gebrul)
+SEQ_Summit_StormSiegeFinale_ToHead_FromClouds_Line_4	CC: - [Mio] Ja man!\nNO_CC: - Ja man!
+SEQ_Summit_StormSiegeFinale_ToHead_FromClouds_Line_3	CC: - [Zoe] Laatste poging, Mio!\nNO_CC: - Laatste poging, Mio!
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_13	- Jaag het neer!
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_12	- Het ontsnapt!
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_3	- We staan achter je!
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_8	CC: (Mio kreunt)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_7	CC: (Zoe en Mio roepen)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_14	CC: (Zoe roept)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_9	CC: (Zoe roept)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_6	CC: (avontuurlijke muziek)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_1	CC: (gebrul)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_11	CC: (gebrul)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_5	CC: (gebrul)
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_4	CC: - [Zoe] Aanval!\nNO_CC: - Aanval!
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_2	CC: - [Zoe] Nu wreken we alle draken!\nNO_CC: - Nu wreken we alle draken!
+SEQ_Summit_StormSiegeIntro_StoneBeast_Intro_Line_10	Voor de eer!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_13	- Oké.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_25	- Braaf!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_12	- Hou het vast, we hebben ze later nodig.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_29	- Laten we het doen!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_8	- Mio! Je hand.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_27	- Nee, niets.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_19	- Oké.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_6	- Oké.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_28	- Laten we dan de hel loslaten!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_11	- Ze zijn verrassend licht.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_3	- Deze plek is enorm, Zoe.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_18	- Wow! Dit is waanzinnig!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_24	CC: (Mio kreunt en lacht)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_10	CC: (Zoe lacht zacht)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_21	CC: (Zoe kreunt)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_15	CC: (draken brullen)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_16	CC: (lacht) Verdomme!\nNO_CC: Verdomme!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_2	CC: (borrelend gesmolten goud)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_23	CC: (gebrul)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_9	CC: (zwaard suist)\n(Mio kreunt)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_1	CC: (vlotte, intrigerende muziek)
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_7	CC: - [Drakenbeeld] Pak je wapen\nen vlieg. Versla het beest in de lucht.\nNO_CC: - Pak je wapen en vlieg.\nVersla het beest in de lucht.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_5	CC: - [Mio] Ja! Het is best gaaf.\nNO_CC: - Ja! Het is best gaaf.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_4	CC: - [Zoe] Geweldig, hè?\nNO_CC: - Geweldig, hè?
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_17	CC: - [Zoe] Gaaf, hè?\nNO_CC: - Gaaf, hè?
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_14	CC: [Mio] Whoa!\nNO_CC: Whoa!
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_20	Volg mij.
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_22	Denk eraan, nader haar voorzichtig\nen zorg dat je…
+SEQ_Summit_TreasureTemple_AdultDragons_Intro_Line_26	Wat wilde je zeggen?
+SEQ_Summit_TreasureTemple_Decimator_Intro_Line_2	CC: (gebrul)
+SEQ_Summit_TreasureTemple_Decimator_Intro_Line_4	CC: - [Mio] Ja man!\nNO_CC: - Ja man!
+SEQ_Summit_TreasureTemple_Decimator_Intro_Line_1	CC: - [Zoe] Nu is er geen ontkomen meer!\nNO_CC: - Nu is er geen ontkomen meer!
+SEQ_Summit_TreasureTemple_Decimator_Intro_Line_3	CC: [Zoe] Klaar om te rocken, Mio?\nNO_CC: Klaar om te rocken, Mio?
+SEQ_Summit_TreasureTemple_Decimator_Outro_Line_4	CC: (Mio en Zoe kreunen)
+SEQ_Summit_TreasureTemple_Decimator_Outro_Line_5	CC: (muziek vervaagt)
+SEQ_Summit_TreasureTemple_Decimator_Outro_Line_6	CC: (magische muziek)
+SEQ_Summit_TreasureTemple_Decimator_Outro_Line_2	CC: - [Mio] Oké, aan de slag.\nNO_CC: - Oké, aan de slag.
+SEQ_Summit_TreasureTemple_Decimator_Outro_Line_1	CC: - [Zoe] Laatste poging, Mio.\n(spannende muziek)\nNO_CC: - Laatste poging, Mio.
+SEQ_Summit_TreasureTemple_Decimator_Outro_Line_3	CC: - [Zoe] Doei, verrader.\nNO_CC: - Doei, verrader.
+SEQ_Summit_TreasureTemple_DragonRide_End_Line_1	CC: (epische muziek)
+SEQ_Summit_WaterTemple_Raft_Attack_Line_1	- Oh, jee!
+SEQ_Summit_WaterTemple_Raft_Attack_Line_2	- Wat is er?
+SEQ_Summit_WaterTemple_Raft_Attack_Line_4	- Wat je ook doet, stop niet met peddelen!
+SEQ_Summit_WaterTemple_Raft_Attack_Line_3	CC: (grommen)
+SEQ_Summit_WaterTemple_Raft_Attack_Line_6	CC: (geroffel)
+SEQ_Summit_WaterTemple_Raft_Attack_Line_5	CC: - [Mio] Shit!\nNO_CC: - Shit!
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_10	- Vertrouw haar, dan vertrouwt ze jou.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_9	- Uhm, hoe moet ik dat doen?
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_13	CC: (Mio kreunt)
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_17	CC: (Zoe lacht)
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_1	CC: (draken tjilpen)
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_7	CC: (schril geschreeuw)
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_4	CC: (borrelend water)
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_2	CC: - Zo is het goed. (lacht zacht)\nNO_CC: - Zo is het goed.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_6	CC: - Uhm… Zoe? (zucht)\nNO_CC: - Uhm... Zoe?
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_15	CC: - [Drakenbeeld] Nu, sneller en sterker,\nwordt het pad naar de volgende tempel uitgehakt.\nNO_CC: - Nu, sneller en sterker,\nwordt het pad naar de volgende tempel uitgehakt.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_11	CC: - [Mio] Oké. Uhm…\nNO_CC: - Oké. Uhm...
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_19	CC: - [Mio] Oké. Whoa! Rustig, rustig, rustig.\nNO_CC: - Oké. Whoa! Rustig, rustig, rustig.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_8	CC: - [Zoe] Laten we gaan.\nNO_CC: - Laten we gaan.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_16	CC: - [Zoe] Oké. Houd je goed vast.\nNO_CC: - Oké. Houd je goed vast.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_20	CC: - [Zoe] Whoa!\nNO_CC: - Whoa!
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_5	CC: Kom hier. (lacht zacht)\nNO_CC: Kom hier.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_18	CC: [Zoe] Door de waterval!\nNO_CC: Door de waterval!
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_12	Rustig aan, meisje.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_14	Kalm. Kalm, meisje.
+SEQ_Summit_WaterTempleInner_TeenDragons_Intro_Line_3	Stap achteruit.
+SEQ_Tundra_Crack_Evergreen_Merge_Line_3	- Klinkt intrigerend.
+SEQ_Tundra_Crack_Evergreen_Merge_Line_5	- Zoe?
+SEQ_Tundra_Crack_Evergreen_Merge_Line_8	CC: (Zoe lacht zacht)
+SEQ_Tundra_Crack_Evergreen_Merge_Line_10	CC: (rotsen brokkelen af)
+SEQ_Tundra_Crack_Evergreen_Merge_Line_11	CC: (magische muziek)
+SEQ_Tundra_Crack_Evergreen_Merge_Line_6	CC: (krakend hout)
+SEQ_Tundra_Crack_Evergreen_Merge_Line_4	CC: - [Zoe] Kijk eens.\nNO_CC: - Kijk eens.
+SEQ_Tundra_Crack_Evergreen_Merge_Line_1	CC: - [Zoe] Oké. Dit is het hart van het bos,\nNO_CC: - Oké. Dit is het hart van het bos,
+SEQ_Tundra_Crack_Evergreen_Merge_Line_13	CC: - [Zoe] Yep. Ik ben nu Moeder Aarde,\nNO_CC: - Yep. Ik ben nu Moeder Aarde,
+SEQ_Tundra_Crack_Evergreen_Merge_Line_7	CC: [Mio] Hé!\nNO_CC: Hé!
+SEQ_Tundra_Crack_Evergreen_Merge_Line_14	CC: en maak ik de regels, zeg maar. (lacht zacht)\nNO_CC: en maak ik de regels, zeg maar.
+SEQ_Tundra_Crack_Evergreen_Merge_Line_12	Ben jij dat?
+SEQ_Tundra_Crack_Evergreen_Merge_Line_9	Stop daarmee! Laat je zien!
+SEQ_Tundra_Crack_Evergreen_Merge_Line_2	de pure essentie van de wildernis.
+SEQ_Tundra_Crack_Forest_Reunited_Line_4	- Ik wist het!
+SEQ_Tundra_Crack_Forest_Reunited_Line_3	- Oh, ja.
+SEQ_Tundra_Crack_Forest_Reunited_Line_1	CC: (geroffel)
+SEQ_Tundra_Crack_Forest_Reunited_Line_2	CC: - [Zoe] (zucht) Heb je me gemist?\nNO_CC: - Heb je gemist?
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_6	- Fantasy of niet, het blijft een beetje wreed.
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_4	- Hoe heeft het dat in hemelsnaam overleefd?
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_5	- Het is fantasy en ze zijn pluizig.
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_2	CC: (vogels tjilpen)
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_3	CC: (kalm en vrolijke muziek)
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_1	CC: (luide knal)
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_7	CC: - [Zoe] Ja, ik moet dit deel misschien herschrijven\nNO_CC: - Ja, ik moet dit deel misschien herschrijven
+SEQ_Tundra_Crack_Swamp_BirdSmash_Line_8	wanneer ik de kans krijg.
+SEQ_Tundra_IcePalace_Courtyard_BreakIn_Line_2	CC: (zwaar ademen)
+SEQ_Tundra_IcePalace_Courtyard_BreakIn_Line_1	CC: - [Zoe] Schiet op! Ga!\nNO_CC: - Schiet op! Ga!
+SEQ_Tundra_IcePalace_IceKing_HitByFirstSphere_Line_1	CC: (IJskoning gebrul)
+SEQ_Tundra_IcePalace_IceKing_HitByFirstSphere_Line_2	CC: (krakend ijs)
+SEQ_Tundra_IcePalace_IceKing_LastPhaseReveal_Line_2	CC: (IJskoning gebrul)
+SEQ_Tundra_IcePalace_IceKing_LastPhaseReveal_Line_1	CC: (zwaar gestamp)
+SEQ_Tundra_IcePalace_King_Defeat_Line_19	- Oké, het aappendeel\nviel helemaal niet tegen.
+SEQ_Tundra_IcePalace_King_Defeat_Line_3	- Aww...
+SEQ_Tundra_IcePalace_King_Defeat_Line_23	- Ik ga deze plek missen.
+SEQ_Tundra_IcePalace_King_Defeat_Line_24	- Laten we hier weggaan.
+SEQ_Tundra_IcePalace_King_Defeat_Line_4	- Nee, nee, nee. Laat je niet foppen. Fo, fo.
+SEQ_Tundra_IcePalace_King_Defeat_Line_18	- Oh, je kunt beter dan dat.
+SEQ_Tundra_IcePalace_King_Defeat_Line_16	- De wereld redden!
+SEQ_Tundra_IcePalace_King_Defeat_Line_22	- De glitch!\n- Eindelijk!
+SEQ_Tundra_IcePalace_King_Defeat_Line_15	- Wat doet het?
+SEQ_Tundra_IcePalace_King_Defeat_Line_1	CC: (Mio kreunt)
+SEQ_Tundra_IcePalace_King_Defeat_Line_7	CC: (Zoe lacht)
+SEQ_Tundra_IcePalace_King_Defeat_Line_10	CC: (vogels tjilpen)
+SEQ_Tundra_IcePalace_King_Defeat_Line_5	CC: (gesiss)
+SEQ_Tundra_IcePalace_King_Defeat_Line_6	CC: (barstend ijs en krakend hout)
+SEQ_Tundra_IcePalace_King_Defeat_Line_25	CC: (luide elektronische suizing)
+SEQ_Tundra_IcePalace_King_Defeat_Line_2	CC: (miauwen)
+SEQ_Tundra_IcePalace_King_Defeat_Line_9	CC: (gechatter van apen)
+SEQ_Tundra_IcePalace_King_Defeat_Line_21	CC: (geroffel)
+SEQ_Tundra_IcePalace_King_Defeat_Line_8	CC: (magische muziek)

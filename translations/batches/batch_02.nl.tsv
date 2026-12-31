@@ -1,0 +1,150 @@
+SEQ_MeltDown_Traversal_Split_WakeUp_Line_3	CC: - [Mio] Ja? Waar ben je?\nNO_CC: - Waar ben je?
+SEQ_MeltDown_Traversal_Split_WakeUp_Line_2	CC: - [Zoe] Mio!?\nNO_CC: - Mio!?
+SEQ_MeltDown_Traversal_Split_WakeUp_Line_4	CC: - [Zoe] Hier.\nNO_CC: - Hier.
+SEQ_MeltDown_WorldSpin_Tablet_Intro_Line_2	- Zoe!?
+SEQ_MeltDown_WorldSpin_Tablet_Intro_Line_1	CC: (gromt en hijgt)
+SEQ_MeltDown_WorldSpin_Tablet_Intro_Line_4	CC: - [Mio] Wat is dit in godsnaam?\nNO_CC: - Wat is dit in godsnaam?
+SEQ_MeltDown_WorldSpin_Tablet_Intro_Line_3	CC: - [Zoe] Mio? Hoor je me?\nNO_CC: - Mio? Hoor je me?
+SEQ_MeltDown_WorldSpin_Tablet_Kick_Line_1	- Surprise!
+SEQ_MeltDown_WorldSpin_Tablet_Kick_Line_2	CC: (schrikt)
+SEQ_OilRig_ShipRun_FinalDoor_ShipAppear_Line_1	CC: (Mio en Zoe grommen)
+SEQ_OilRig_ShipRun_FinalDoor_ShipAppear_Line_3	CC: - [Mio] Onze enige uitweg!\nNO_CC: - Onze enige uitweg!
+SEQ_OilRig_ShipRun_FinalDoor_ShipAppear_Line_2	CC: - [Mio] Dat is ons schip, pak 'm!\n- [Zoe] Wat!?\nNO_CC: - Dat is ons schip, pak 'm!\n- Wat!?
+SEQ_OilRig_ShipRun_Hijack_BottomGrapple_Line_1	CC: (Mio kreunt)
+SEQ_OilRig_ShipRun_Hijack_BottomGrapple_Line_3	CC: (Mio gromt)\n(piloot schreeuwt)
+SEQ_OilRig_ShipRun_Hijack_BottomGrapple_Line_2	CC: - [Piloot] Verdomme!\nNO_CC: - Verdomme!
+SEQ_OilRig_ShipRun_Hijack_TopGrapple_Line_1	CC: (Zoe en soldaat worstelen)
+SEQ_OilRig_ShipRun_Hijack_TopGrapple_Line_3	CC: (Zoe kreunt en hijgt)
+SEQ_OilRig_ShipRun_Hijack_TopGrapple_Line_2	CC: (soldaat schreeuwt)
+SEQ_Outro_Cemetary_The_End_Line_25	"Split Fiction"? Dat klinkt gaaf.
+SEQ_Outro_Cemetary_The_End_Line_14	- Hij is trots op je. Ik ben trots op je.
+SEQ_Outro_Cemetary_The_End_Line_12	- Hoe gaat het met je?
+SEQ_Outro_Cemetary_The_End_Line_13	- Goed.
+SEQ_Outro_Cemetary_The_End_Line_6	- Het is een releasefeest, geen overval.
+SEQ_Outro_Cemetary_The_End_Line_7	- Kijk wat ik te pakken heb!
+SEQ_Outro_Cemetary_The_End_Line_9	- Kijk eens, pap.
+SEQ_Outro_Cemetary_The_End_Line_4	- Dit soort kleding zit nooit lekker.
+SEQ_Outro_Cemetary_The_End_Line_20	- Wens ons veel succes.
+SEQ_Outro_Cemetary_The_End_Line_31	We hebben in ieder geval elkaar.
+SEQ_Outro_Cemetary_The_End_Line_32	Beste vrienden, voor altijd.
+SEQ_Outro_Cemetary_The_End_Line_1	CC:
+SEQ_Outro_Cemetary_The_End_Line_2	CC:
+SEQ_Outro_Cemetary_The_End_Line_45	CC: (beiden lachen)
+SEQ_Outro_Cemetary_The_End_Line_17	CC: (lacht zachtjes)
+SEQ_Outro_Cemetary_The_End_Line_3	CC: (zachte muziek)
+SEQ_Outro_Cemetary_The_End_Line_11	CC: (zucht diep)
+SEQ_Outro_Cemetary_The_End_Line_35	CC: - [Mio] (lacht) Wie zegt er nou 'bestie'?\nNO_CC: - Wie zegt er nou 'bestie'?
+SEQ_Outro_Cemetary_The_End_Line_41	CC: - [Mio] (gromt) Goed!\nJe bent mijn bestie, oké?\nNO_CC: - Goed! Je bent mijn bestie, oké?
+SEQ_Outro_Cemetary_The_End_Line_29	CC: - [Mio] Oké of geweldig?\nNO_CC: - Oké of geweldig?
+SEQ_Outro_Cemetary_The_End_Line_23	CC: - [Mio] Als werktitel, niet als officiële titel.\nNO_CC: - Als werktitel, niet als officiële titel.
+SEQ_Outro_Cemetary_The_End_Line_26	CC: - [Mio] Denk ik.\nNO_CC: - Denk ik.
+SEQ_Outro_Cemetary_The_End_Line_33	CC: - [Mio] Soms vergeet ik hoe kitselerig je bent.\nNO_CC: - Soms vergeet ik hoe kitselerig je bent.
+SEQ_Outro_Cemetary_The_End_Line_21	CC: - [Mio] En toch kan ik niet geloven\ndat we het "Split Fiction" hebben genoemd.\nNO_CC: - En toch kan ik niet geloven\ndat we het "Split Fiction" hebben genoemd.
+SEQ_Outro_Cemetary_The_End_Line_30	CC: - [Zoe] (lacht zachtjes) Maakt dat uit?\nNO_CC: - Maakt dat uit?
+SEQ_Outro_Cemetary_The_End_Line_43	CC: - [Zoe] Och, zie je? je KUNT het zeggen!\nNO_CC: - Och, zie je? je KUNT het zeggen!
+SEQ_Outro_Cemetary_The_End_Line_22	CC: - [Zoe] Maar, was dat niet jouw idee?\nNO_CC: - Maar, was dat niet jouw idee?
+SEQ_Outro_Cemetary_The_End_Line_37	CC: - [Zoe] Daar kan ik mee leven.\n- [Mio] Verrast me niet.\nNO_CC: - Daar kan ik mee leven.\n- Verrast me niet.
+SEQ_Outro_Cemetary_The_End_Line_36	CC: - [Zoe] Ja, dat doe ik.\n- [Mio] En kleine kinderen.\nNO_CC: - Ja, dat doe ik.\n- En kleine kinderen.
+SEQ_Outro_Cemetary_The_End_Line_24	CC: - [Zoe] Het begint me eigenlijk wel te bevallen.\nNO_CC: - Het begint me eigenlijk wel te bevallen.
+SEQ_Outro_Cemetary_The_End_Line_40	CC: - [Zoe] Omarm gewoon je innerlijke kind.\nNO_CC: - Omarm gewoon je innerlijke kind.
+SEQ_Outro_Cemetary_The_End_Line_28	CC: - [Zoe] Mijn onderbuik zegt me\ndat het goed komt.\nNO_CC: - Mijn onderbuik zegt me dat het goed komt.
+SEQ_Outro_Cemetary_The_End_Line_34	CC: - [Zoe] Och, kom op, bestie.\nNO_CC: - Och, kom op, bestie.
+SEQ_Outro_Cemetary_The_End_Line_39	CC: - [Zoe] Je weet dat je het wilt...\n - [Mio] Stop!\nNO_CC: - Je weet dat je het wilt...\n- Stop!
+SEQ_Outro_Cemetary_The_End_Line_38	CC: - [Zoe] Weet je, jij kunt het ook gewoon zeggen...\n- [Mio] Nope!\nNO_CC: - Weet je, jij kunt het ook gewoon zeggen...\n- Nope!
+SEQ_Outro_Cemetary_The_End_Line_8	Het eerste exemplaar uit de printer.
+SEQ_Outro_Cemetary_The_End_Line_42	Ben je nu tevreden?
+SEQ_Outro_Cemetary_The_End_Line_10	Ik ben uitgegeven.
+SEQ_Outro_Cemetary_The_End_Line_15	Ik zeg je, ons boek is fantastisch.
+SEQ_Outro_Cemetary_The_End_Line_18	Zullen we?
+SEQ_Outro_Cemetary_The_End_Line_27	Hoe zal ons boek volgens jou worden ontvangen?
+SEQ_Outro_Cemetary_The_End_Line_19	De eregasten mogen niet te laat komen\nop hun eigen releasefeest.
+SEQ_Outro_Cemetary_The_End_Line_5	Zo onhandig zijn die.
+SEQ_Outro_Cemetary_The_End_Line_44	Ik denk dat ik nu ga huilen.
+SEQ_Outro_Cemetary_The_End_Line_16	Wij zijn fantastisch.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_3	- Waren wij net bewusteloos in ons onderbewuste?
+SEQ_Prison_Arena_Elevator_WakeUp_Line_2	CC: (Mio en Zoe kreunen)
+SEQ_Prison_Arena_Elevator_WakeUp_Line_8	CC: (Mio en Zoe schreeuwen)
+SEQ_Prison_Arena_Elevator_WakeUp_Line_9	CC: (menigte juicht en scandeert ritmisch)
+SEQ_Prison_Arena_Elevator_WakeUp_Line_11	CC: (dreigende muziek)
+SEQ_Prison_Arena_Elevator_WakeUp_Line_1	CC: - [Echoende stem] Word wakker. Word wakker.\nNO_CC: - Word wakker. Word wakker.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_12	CC: - [Mech] (met diepe stem)\nGedetineerden gevonden. Blijft staan voor de straf.\nNO_CC: - Gedetineerden gevonden. Blijft staan voor de straf.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_14	CC: - [Mio] Dan geven we ze wat ze willen.\nNO_CC: - Dan geven we ze wat ze willen.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_10	CC: - [Mio] Whoa!\nDit lijkt wel een bloedig gladiatorengevecht!\nNO_CC: - Whoa!\nDit lijkt wel een bloedig gladiatorengevecht!
+SEQ_Prison_Arena_Elevator_WakeUp_Line_4	CC: - [Mio] Ja, dat was... nieuw.\nNO_CC: - Ja, dat was... nieuw.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_6	CC: - [Mio] Ja, wat een publiek.\nNO_CC: - Ja, wat een publiek.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_13	CC: - [Zoe] Ik denk dat wij de hoofdact zijn.\nNO_CC: - Ik denk dat wij de hoofdact zijn.
+SEQ_Prison_Arena_Elevator_WakeUp_Line_5	CC: - [Zoe] Oh man, is dat een arena?\nNO_CC: - Oh man, is dat een arena?
+SEQ_Prison_Arena_Elevator_WakeUp_Line_7	CC: - [Zoe] Wow!\nNO_CC: - Wow!
+SEQ_Prison_Arena_Suit_Powerup_Line_4	CC: - [Mio] Zet je boze gezicht op, Zoe!\nNO_CC: - Zet je boze gezicht op, Zoe!
+SEQ_Prison_Arena_Suit_Powerup_Line_1	CC: - [Mio] Zoe, kijk!\nNO_CC: - Zoe, kijk!
+SEQ_Prison_Arena_Suit_Powerup_Line_2	CC: - [Zoe] Ah, mooi!\nNO_CC: - Ah, mooi!
+SEQ_Prison_Arena_Suit_Powerup_Line_3	Het is tijd...
+SEQ_Prison_Boss_Darkness_BrainHack_Line_6	CC: (Duistere Mio gromt)
+SEQ_Prison_Boss_Darkness_BrainHack_Line_1	CC: (Mio gromt)
+SEQ_Prison_Boss_Darkness_BrainHack_Line_5	CC: (Zoe schreeuwt en hijgt)
+SEQ_Prison_Boss_Darkness_BrainHack_Line_3	CC: (gromt van pijn)
+SEQ_Prison_Boss_Darkness_BrainHack_Line_2	CC: (ritmisch pulseren)
+SEQ_Prison_Boss_Darkness_BrainHack_Line_4	CC: - (schreeuwend) Blijf uit mijn hoofd!\nNO_CC: - Blijf uit mijn hoofd!
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_5	- Blijf weg!
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_3	CC: (Mio en Zoe schreeuwen)
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_8	CC: (Mio gromt)
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_6	CC: (hijgt)
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_4	CC: (hijgt) Wat breekt er eerst,\nje geest of je ruggengraat?\nNO_CC: Wat breekt er eerst,\nje geest of je ruggengraat?
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_1	CC: - Hoe durf je? (haalt diep adem)\nNO_CC: - Hoe durf je?
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_7	CC: [Zoe] Kom op! Kom overeind!\nNO_CC: Kom op! Kom overeind!
+SEQ_Prison_Boss_Darkness_CrossCheck_Line_2	Verdrink in mijn schaduw!
+SEQ_Prison_Boss_Darkness_Defeat_Line_18	- Je innerlijke demonen verslaan?
+SEQ_Prison_Boss_Darkness_Defeat_Line_21	- Maak het niet te gek.
+SEQ_Prison_Boss_Darkness_Defeat_Line_20	- Vriend? Je bedoelt beste vriend.
+SEQ_Prison_Boss_Darkness_Defeat_Line_19	- Een vriend hebben.
+SEQ_Prison_Boss_Darkness_Defeat_Line_12	- Dit was me zonder jou niet gelukt, Zoe.
+SEQ_Prison_Boss_Darkness_Defeat_Line_14	- Oh!
+SEQ_Prison_Boss_Darkness_Defeat_Line_22	- Oh, nee!
+SEQ_Prison_Boss_Darkness_Defeat_Line_17	- Dit is dus hoe het voelt, hè?
+SEQ_Prison_Boss_Darkness_Defeat_Line_8	- Dus, ze is eindelijk weg?
+SEQ_Prison_Boss_Darkness_Defeat_Line_10	- Wel, goed voor je.\nWant die duistere Mio is een echte spelbreker.
+SEQ_Prison_Boss_Darkness_Defeat_Line_4	Gaat het met je?
+SEQ_Prison_Boss_Darkness_Defeat_Line_23	CC: (Mio en Zoe schreeuwen)
+SEQ_Prison_Boss_Darkness_Defeat_Line_11	CC: (Mio ademt uit)
+SEQ_Prison_Boss_Darkness_Defeat_Line_6	CC: (Mio zucht en lacht zachtjes)
+SEQ_Prison_Boss_Darkness_Defeat_Line_15	CC: (kalm, geruststellende muziek)
+SEQ_Prison_Boss_Darkness_Defeat_Line_1	CC: (hijgt en hoest)
+SEQ_Prison_Boss_Darkness_Defeat_Line_9	CC: - (diepe ademhaling) Ja. Ja.\nNO_CC: - Ja. Ja.
+SEQ_Prison_Boss_Darkness_Defeat_Line_7	CC: - Dit voelt goed. (haalt diep adem)\nNO_CC: - Dit voelt goed.
+SEQ_Prison_Boss_Darkness_Defeat_Line_2	CC: - [Zoe] Mio?\nNO_CC: - Mio?
+SEQ_Prison_Boss_Darkness_Defeat_Line_3	Mio!
+SEQ_Prison_Boss_Darkness_Defeat_Line_13	Dank je.
+SEQ_Prison_Boss_Darkness_Defeat_Line_5	Wat is er aan de hand?
+SEQ_Prison_Boss_Darkness_Defeat_Line_16	Ja, oké. Neem je tijd maar.
+SEQ_Prison_Boss_Darkness_FinisherEnd_Line_1	CC: - (schreeuwt) Nee! Ik was... je enige... vriend.\nNO_CC: - Nee! Ik was... je enige... vriend.
+SEQ_Prison_Boss_Darkness_FinisherFail_Line_1	CC: (worstelt)
+SEQ_Prison_Boss_Darkness_FinisherFail_Line_2	CC: - Buig voor de angst! (schreeuwt)\nNO_CC: - Buig voor de angst!
+SEQ_Prison_Boss_Darkness_FinisherStart_Line_3	- Sterf!
+SEQ_Prison_Boss_Darkness_FinisherStart_Line_1	CC: (gromt en hijgt)
+SEQ_Prison_Boss_Darkness_FinisherStart_Line_2	CC: (gromt)
+SEQ_Prison_Boss_Tower_Fight_Line_7	- En ik breek niet.\nIk geef niet toe aan zwakte.
+SEQ_Prison_Boss_Tower_Fight_Line_3	- Help!
+SEQ_Prison_Boss_Tower_Fight_Line_5	- Ik ben kracht. Ik ben angst. Ik ben de echte Mio.
+SEQ_Prison_Boss_Tower_Fight_Line_9	- Laat haar los!
+SEQ_Prison_Boss_Tower_Fight_Line_19	- Oh, dat klinkt goed.
+SEQ_Prison_Boss_Tower_Fight_Line_6	- Stop daarmee!
+SEQ_Prison_Boss_Tower_Fight_Line_18	En nu, nu is het tijd dat je verdwijnt.
+SEQ_Prison_Boss_Tower_Fight_Line_17	Maar niet meer.
+SEQ_Prison_Boss_Tower_Fight_Line_14	CC: (Mio snakt naar adem)
+SEQ_Prison_Boss_Tower_Fight_Line_1	CC: (Mio worstelt)
+SEQ_Prison_Boss_Tower_Fight_Line_10	CC: (Mio worstelt)
+SEQ_Prison_Boss_Tower_Fight_Line_2	CC: (Zoe schreeuwt en bonkt)
+SEQ_Prison_Boss_Tower_Fight_Line_12	CC: (elektrisch geknetter)
+SEQ_Prison_Boss_Tower_Fight_Line_13	CC: (klinkend metaal)
+SEQ_Prison_Boss_Tower_Fight_Line_15	CC: - Je hebt me door eindeloze nachten gesleept. (hijgt)\nNO_CC: - Je hebt me door eindeloze nachten gesleept.
+SEQ_Prison_Boss_Tower_Fight_Line_11	CC: - [Duistere Mio] (snuift)\nEen vriend verandert niets aan je ondergang.\nNO_CC: - Een vriend verandert niets aan je ondergang.
+SEQ_Prison_Boss_Tower_Fight_Line_20	CC: - [Duistere Mio] Het zal een dappere poging zijn,\nmaar zinloos.\nNO_CC: - Het zal een dappere poging zijn,\nmaar zinloos.
+SEQ_Prison_Boss_Tower_Fight_Line_4	CC: [Mio] Zoe!\nNO_CC: Zoe!
+SEQ_Prison_Boss_Tower_Fight_Line_16	Ik heb je ooit nodig gehad.
+SEQ_Prison_Boss_Tower_Fight_Line_8	Ik zal mezelf niet inhouden en de wereld straffen\nvoor wat ze papa heeft aangedaan.
+SEQ_Prison_Containment_CellBlock_AWO_Line_19	**** dit! Dit is niet eerlijk.
+SEQ_Prison_Containment_CellBlock_AWO_Line_17	En hij ontmoette een... een vogel.
+SEQ_Prison_Containment_CellBlock_AWO_Line_18	En de vogel zei, uh... hmm...
+SEQ_Prison_Containment_CellBlock_AWO_Line_7	Maak je nou een grap?!
+SEQ_Prison_Containment_CellBlock_AWO_Line_1	Hé... Wil je alsjeblieft die knoppen indrukken?
+SEQ_Prison_Containment_CellBlock_AWO_Line_3	Die brengt ons nog om!

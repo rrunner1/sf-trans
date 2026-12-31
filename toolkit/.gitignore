@@ -1,0 +1,11 @@
+# generated work dirs / game data — never commit
+out/
+work/
+*.ucas
+*.utoc
+*.uasset
+*.bin
+*.log
+*.pdb
+# proprietary Oodle codec: copy it in locally, do not redistribute
+oo2core_*.dll
